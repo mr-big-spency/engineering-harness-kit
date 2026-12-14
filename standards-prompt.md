@@ -9,7 +9,7 @@ Use RFC-style levels. MUST means required when the rule's scope applies. SHOULD 
 
 ## Required practices
 
-For delegated no-cost approvals, verify operation-specific limits, overages and renewals. Log each grant with scope, grantor, timestamp, evidence and outcome, link the work record and report the grant and result in chat. Refer paid or uncertain costs to the owner. Preserve explicit exclusions and independent checks.
+For delegated no-cost approvals, verify operation-specific limits, overages and renewals. Log each grant with scope, grantor, timestamp, evidence and outcome, and link the work record. Use the register alone unless the project owner requests chat updates. Refer paid or uncertain costs to the owner. Preserve explicit exclusions and independent checks.
 
 Before execution, pair each workUnits entry with a modelPlan record containing unit, workType, model, effort, rationale, checkpoint, verification and resumeAt. Record effective settings only when observable. Give each check one primary owner. For usage reviews, report the time window, coverage and gaps from authorized aggregate counters. Deduplicate cumulative samples by session. Cached input and reasoning output are subsets when already included in totals. Keep raw conversations private and distinguish token counts from billed cost.
 
