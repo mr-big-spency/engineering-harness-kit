@@ -1,0 +1,33 @@
+# Engineering harness prompt kit
+
+Use this kit to turn a project idea into small, testable tasks that another session can pick up. The assistant interviews you about your goals, records decisions and keeps the work ledger in your own repository.
+
+**[Open the all-in-one setup prompt](mega-prompt.md)** · [How it works](one-page-overview.md) · [Resume work](run-prompt.md)
+
+## Start in your own project
+
+1. Open your project folder in a coding assistant with repository access. Keep private work in a private repository.
+2. Open the [mega prompt](mega-prompt.md), copy the entire code block and paste it into your session. It includes the setup interview, engineering standards and optional web UI requirements.
+3. Answer the questions. Confirm the desired model, time zone, budget, permissions and success criteria. Review the first task and its acceptance checks before expanding scope.
+
+For example, try “I want a private reading list for my book club. Start locally, spend nothing and ask before publishing.” The first checkpoint should explain what works, what was tested and who takes the next step.
+
+## Use individual parts
+
+- [Setup interview](setup-prompt.md) and [engineering standards](standards-prompt.md) for a new project
+- [Web UI specification](ui-specification.md) for accessible, responsive interfaces
+- [Continuation prompt](run-prompt.md) for a fresh session or teammate
+
+The prompts cannot grant account access, install integrations or guarantee background execution. Confirm the tools available in your session. Keep secrets, logs and owner decisions out of this public repository.
+
+## Maintain the kit
+
+The Coordinator updates the setup and run prompts in the same repository change as every material change to project setup or harness workflow, including approved internal improvements and reusable owner instructions. Update the standards companion with material standards or source changes, and the overview whenever the way the harness works changes. Verify that each full block can be copied and that it works with the project’s catalog or the companion where needed. Record project-specific decisions, schedules, and approval scopes in their scoped records, and store secrets in approved secret storage.
+
+The owner can choose email for actionable operational questions. Verify the mailbox and connector first and document exactly how replies enter the existing approval and recovery workflow.
+
+For a web application, bring the [reusable UI specification](ui-specification.md) into the kickoff interview and verification plan. It covers accessibility, tokens, layout, state and optional AI-assisted interactions.
+
+Keep approved local browser rehearsals within the active lease and verify runtime shutdown.
+
+For routine resumes, use the run block with the existing catalog. Email, browser, staging and walkthrough instructions are inside both copy blocks and apply only within verified scope. Report missing measurements explicitly.
