@@ -4,7 +4,11 @@ Use this kit to turn a project idea into small, testable tasks that another sess
 
 **[Open the all-in-one setup prompt](mega-prompt.md)** · [How it works](one-page-overview.md) · [Resume work](run-prompt.md)
 
-## Start in your own project
+## Short start for a checkout with kit access
+
+> Act as my project coordinator. Start read-only and honor any pause. Use the kit in this checkout. If the kit is missing, ask me for it. For a new project read setup-prompt.md and ask one essential question at a time. For existing work read run-prompt.md and the latest verified handoff. Load only applicable sections of standards-prompt.md and ui-specification.md. Follow the project’s own approval, privacy, model and cost limits. Give me the first verifiable outcome, its acceptance check and the next action. Continue authorized work through verified delivery or a specific blocker. Report evidence, risks and what still needs my decision.
+
+## Start without file access
 
 1. Open your project folder in a coding assistant with repository access. Keep private work in a private repository.
 2. Open the [mega prompt](mega-prompt.md), copy the entire code block and paste it into your session. It includes the setup interview, engineering standards, optional web UI requirements, resumption and completion reporting.
@@ -21,6 +25,8 @@ For example, try “I want a private reading list for my book club. Start locall
 The prompts cannot grant account access, install integrations or guarantee background execution. Confirm the tools available in your session. Keep secrets, logs and owner decisions out of this public repository.
 
 ## Maintain the kit
+
+Use the low-usage agreement in the setup prompt. Keep short work briefs, bounded diagnostics, automated delivery receipts and per-unit usage comparisons in the continuation process. Treat the one-page overview as a quick reference.
 
 The all-in-one prompt includes setup, standards, web UI, continuation and completion reporting. Choose the applicable path. Ask one decision at a time. Compare the owner instruction register to the exported guidance before sharing. Keep private answers in the project.
 

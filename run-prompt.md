@@ -75,4 +75,17 @@ Before closing, verify clean or explicitly handed-off files, published branch an
 
 Send a final report to the owner through the authorized channel as soon as the agreed scope passes. Include time and time zone, delivered scope, tested revision and environment, how to access it, evidence links, acceptance results, operational owner, cost and usage limits, remaining risks, explicitly deferred items, rollback and support instructions, timer status and any owner action. State when none is needed. Link the report in the private ledger and record delivery. If delivery fails, preserve the unsent handoff and surface the failure. Never claim an unverified delivery.
 
+
+Daily usage review
+
+Once every 24 elapsed hours while active, use the first existing retrospective after the deadline. Avoid an extra timer. Check the deadline before skipping an unchanged interval. Compare authorized aggregates with the previous day and normalize by comparable completed units. Separate cached input, uncached input, output, coordinator, specialists and automated approval reviews. Check repeated context, excessive tool output, duplicate CI waits, idle polls and unnecessary handoffs. Missing counters are unknown. Never infer charges from gross tokens.
+
+For each material finding record evidence, accountable role, one reversible action, expected measure and follow-up. Apply safe improvements within current authority, verify and roll back regressions. Preserve security, owner decisions, independent review, budget and acceptance. Escalate consequential changes. Recheck after three comparable units. On an unavailable day resume once at the next eligible review, without replaying missed runs. Do not start suspended work.
+
+Low-usage resume checklist
+
+Read the generated project brief first. Honor the pause state before assigning work. Confirm the actual remote revision, ownership and changes since the prior verified checkpoint. Use a bounded evidence excerpt to resolve each discrepancy. Do not reload unchanged files or model transcripts by default. Return a short result with the task, status, revision, check, limits and next owner.
+
+Use the deterministic delivery command after atomic save. Keep the PR and grant linked. Wait within the tool, verify the exact tested and merged revisions, and reuse the verified receipt after interruption. Maintain the same evidence and independent review gates when simplifying workflow. Check the usage budget after three comparable deliveries. Suppress duplicate investigation while preserving owner-requested read-only reports. Before declaring completion verify the deployed artifact, owner receipt, delivery timer state and continuing operational duties.
+
 ```
