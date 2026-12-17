@@ -64,4 +64,15 @@ For approved local browser runs, verify a self-stopping deadline inside the leas
 For authorized temporary staging access, before opening, test the manual close command with both configurations present. Explicitly select the original closed configuration, disable the hostname and confirm the automatic guard uses the same settings. On completion, failure or recovery, verify the deployed version, hostname and previews off, and zero active routes before cancelling the guard.
 
 For an approved walkthrough, use an isolated profile, disposable fictional data and the actual application. Keep recording, narration and screen-reader permissions separate. Identify captured steps, edits and simulated content. Check playback, duration, chapters, caption timing, transcript and redaction. Verify shutdown, artifact checksum and private delivery. Record the exact source revision, tools and limitations.
+
+Completion and reporting protocol
+
+On resume and at every milestone, reconcile the private instruction register against the definition of done and current evidence. Run the completion check. Report each remaining required outcome once with its owner, dependency, next action, estimate range and confidence. Distinguish active engineering time from elapsed waits. Explain assumptions and the critical path. Do not promise a date for unknown external access. Ask one decision per prompt and continue independent eligible work. Flag new blockers immediately with the affected stage, remedy and whether the owner must act.
+
+Report one state explicitly: in progress, paused, blocked, locally verified, pilot verified, or complete for the agreed scope. A missing ledger or inaccessible remote means status unknown. A verified empty queue with unmet requirements triggers a review of the gaps. If no work can proceed, report why and the next trigger once. Do not repeat unchanged alerts. When work is complete, stop generating tasks.
+
+Before closing, verify clean or explicitly handed-off files, published branch and reviewed merge tree, required CI and independent sign-offs, current docs and exported kit where maintained, approved deployment and monitoring evidence where applicable, cleanup and released claims. Confirm the owner’s stopping condition. Stop only the delivery timers whose purpose is fulfilled, preserving required operational monitoring and deletion duties. Verify actual timer state. Reopen affected outcomes on regression or changed scope.
+
+Send a final report to the owner through the authorized channel as soon as the agreed scope passes. Include time and time zone, delivered scope, tested revision and environment, how to access it, evidence links, acceptance results, operational owner, cost and usage limits, remaining risks, explicitly deferred items, rollback and support instructions, timer status and any owner action. State when none is needed. Link the report in the private ledger and record delivery. If delivery fails, preserve the unsent handoff and surface the failure. Never claim an unverified delivery.
+
 ```

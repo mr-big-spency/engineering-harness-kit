@@ -7,7 +7,7 @@ Use this kit to turn a project idea into small, testable tasks that another sess
 ## Start in your own project
 
 1. Open your project folder in a coding assistant with repository access. Keep private work in a private repository.
-2. Open the [mega prompt](mega-prompt.md), copy the entire code block and paste it into your session. It includes the setup interview, engineering standards and optional web UI requirements.
+2. Open the [mega prompt](mega-prompt.md), copy the entire code block and paste it into your session. It includes the setup interview, engineering standards, optional web UI requirements, resumption and completion reporting.
 3. Answer the questions. Confirm the desired model, time zone, budget, permissions and success criteria. Review the first task and its acceptance checks before expanding scope.
 
 For example, try “I want a private reading list for my book club. Start locally, spend nothing and ask before publishing.” The first checkpoint should explain what works, what was tested and who takes the next step.
@@ -21,6 +21,9 @@ For example, try “I want a private reading list for my book club. Start locall
 The prompts cannot grant account access, install integrations or guarantee background execution. Confirm the tools available in your session. Keep secrets, logs and owner decisions out of this public repository.
 
 ## Maintain the kit
+
+The all-in-one prompt includes setup, standards, web UI, continuation and completion reporting. Choose the applicable path. Ask one decision at a time. Compare the owner instruction register to the exported guidance before sharing. Keep private answers in the project.
+
 
 The Coordinator updates the setup and run prompts in the same repository change as every material change to project setup or harness workflow, including approved internal improvements and reusable owner instructions. Update the standards companion with material standards or source changes, and the overview whenever the way the harness works changes. Verify that each full block can be copied and that it works with the project’s catalog or the companion where needed. Record project-specific decisions, schedules, and approval scopes in their scoped records, and store secrets in approved secret storage.
 

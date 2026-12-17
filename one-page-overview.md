@@ -34,3 +34,5 @@ flowchart LR
 **Temporary staging access.** Before opening, test the manual close command with both configurations present. Explicitly select the original closed configuration, disable the hostname and confirm the automatic guard uses the same settings. On completion, failure or recovery, verify the deployed version, hostname and previews off, and zero active routes before cancelling the guard.
 
 **Walkthroughs and usage.** Record the approved application revision with fictional data. Verify playback, captions, privacy and shutdown. Narration provides no screen-reader acceptance evidence. Review aggregate token use by session and disclose gaps in coverage.
+
+**Knowing when to stop.** Ask one decision at a time. Track each requirement to a verified outcome and revision. Report remaining work, estimates and external waits separately. An empty queue alone cannot prove completion. At acceptance, send the owner a linked report with access, evidence, costs, risks and support. Verify delivery timers stopped and retain operational obligations. Reopen affected checks after a regression.
