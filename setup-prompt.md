@@ -19,7 +19,19 @@ Create or adapt these setup outputs and link them from the README: concise root 
 
 Roles and handoffs
 
-Use one primary engineering agent for routine implementation. Roles describe responsibilities. Delegate only genuinely independent reviews or specialized work. Combine related changes in one coherent pull request with small recoverable checkpoints. Run focused tests during development and the required full suite at delivery. Reuse only valid scoped receipts. Automate repetitive documentation and Git operations with deterministic scripts. Start from the compact brief, pass only relevant excerpts, and show check summaries or failures. Avoid duplicate polling. Freeze nonessential process improvements. Prioritize customer-visible functionality and actual release blockers. Keep privacy, safety, review and recovery gates intact.
+Delivery size and staffing
+
+Use the recorded owner choice of Small, Medium, Large or Auto. For Auto, infer size from independently deliverable work and coordination needs. Record the choice, reason, concurrency limit and next review point in the project brief. Resume that choice across sessions. Reassess at a milestone or material scope change. Keep the separate risk tier and all required independent checks even for a small project handling sensitive data.
+
+Small — One product stream or a focused pilot. Use one primary engineering agent for routine implementation. Roles describe responsibilities. Delegate only genuinely independent reviews or specialized work. Combine related changes in one coherent pull request with frequent recoverable commits. Record concise verification and handoff at delivery.
+
+Medium — Several components with separable deliverables. The Coordinator owns dependencies, integration and acceptance. When authorized, assign parallel implementation agents to independent work packets with disjoint file ownership, named reviewers and agreed interfaces. Start with two concurrent workstreams where useful. Merge each independently testable change in dependency order. Run cross-component tests at integration and report blockers and milestone progress.
+
+Large — Multiple teams, services or release trains. Use a coordinating lead, workstream leads and bounded implementation teams where authorized. Record a dependency graph, interface owners, integration milestones and a release owner. Allow scoped subdelegation within the recorded capacity limit. Stage integration with contract tests, independent security and quality reviews, rollout and rollback rehearsals, monitoring and a release decision log. Consolidate workstream reports at milestones and escalate critical blockers immediately.
+
+Across all sizes, follow existing delegation authority, budgets, leases, reporting cadence and privacy limits. Size never grants permissions or spending. Limit concurrency to independent ready work and available review capacity. Serialize conflicting changes. If delegation is unavailable, sequence work locally and leave mandatory independent reviews open until qualified reviewers verify them. Scale down when dependencies or overhead erase the benefit. Preserve evidence and hand off unfinished work before changing owners.
+
+Run focused tests during development and the required full suite at delivery. Reuse only valid scoped receipts. Automate repetitive documentation and Git operations with deterministic scripts. Start from the compact brief, pass only relevant excerpts, and show check summaries or failures. Avoid duplicate polling. Freeze nonessential process improvements. Prioritize customer-visible functionality and actual release blockers. Keep privacy, safety, review and recovery gates intact.
 
 Target 50–70% lower usage per completed deliverable. Compare uncached input plus output per accepted deliverable against a documented baseline of comparable scope, complexity, verification and agent coverage. Count retries and delegated work once. Report coverage gaps and investigate overruns. Never claim savings from a target, incomplete counters or unlike samples.
 

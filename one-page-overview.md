@@ -2,7 +2,7 @@
 
 Below 4% remaining, checkpoint immediately.
 
-Use the [interview](setup-prompt.md) and [standards](standards-prompt.md). One primary agent handles routine work. Group related changes, automate checkpoints and measure accepted deliveries. Keep independent reviews. Never inherit permissions.
+[Interview](setup-prompt.md) · [Standards](standards-prompt.md). Auto sizes staffing. Small uses one agent, Medium parallel owners, Large coordinated teams. Preserve independent reviews and permissions.
 
 ```mermaid
 flowchart LR
