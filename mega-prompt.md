@@ -86,6 +86,8 @@ C. Shared operating instructions for both paths
 
 Roles and handoffs
 
+Track usage throughout each session. Check available quota and measured token deltas at intake, each checkpoint and before costly work. When any applicable limit has less than 8% remaining, or the owner reports low usage, immediately checkpoint before further work. Check again before and after each small unit. Defer nonessential work, new delegations and long runs. Record measured usage, time, coverage gaps, branch, commit, PR, checks, failures, approvals, next action and responsible role in the authorized project record. Verify the remote checkpoint and release ownership safely before exhaustion. If publication fails, preserve local work and report the exact gap. Never guess a percentage from token counts, buy usage or bypass limits. After replenishment, recheck quota, remote state, leases and CI before resuming.
+
 Define named roles with explicit inputs, deliverables, working boundaries, and handoff recipients. Use these role keys or map them to existing names and record the mapping:
 
 - coordinator owns intake, sequencing, assignment, work and decision records, priority conflicts, status publishing, release gates, evidence acceptance, and follow-through. It is the sole channel for questions to the project owner.
