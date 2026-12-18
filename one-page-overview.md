@@ -1,6 +1,6 @@
 # How the engineering harness works
 
-Below 8% remaining, checkpoint immediately.
+Below 4% remaining, checkpoint immediately.
 
 Start with the [setup interview](setup-prompt.md) and [standards](standards-prompt.md). Ask one question at a time. Register owner requirements and agent assumptions separately with origins, tests, status and evidence. A new project inherits no permissions.
 
