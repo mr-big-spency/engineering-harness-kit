@@ -19,6 +19,8 @@ Create or adapt these setup outputs and link them from the README: concise root 
 
 Roles and handoffs
 
+Owner review gate (MUST). Before sharing a customer-facing build for review, verify the exact revision and configuration. Walk the signed-in journey using an authorized test identity, representative real content where permitted, and a clean profile. Inspect rendered desktop and narrow mobile screens in supported themes. Check initial, populated, empty, expired, error and recovery states, labels, contrast, navigation, primary actions, persistence after reload and actual launch data availability. Explicitly compare expected and observed counts and outcomes against each affected requirement. Add regression checks for escaped defects. Record revision, environment, evidence, limitations and remaining blockers without private data. A passing suite, sign-in response or isolated fixture alone is insufficient. Block owner review on any failed or unverified required path. Fix and retest before inviting review. Report progress and blockers separately. Never use a customer's session to satisfy this gate.
+
 Delivery size and staffing
 
 Use the recorded owner choice of Small, Medium, Large or Auto. For Auto, infer size from independently deliverable work and coordination needs. Record the choice, reason, concurrency limit and next review point in the project brief. Resume that choice across sessions. Reassess at a milestone or material scope change. Keep the separate risk tier and all required independent checks even for a small project handling sensitive data.
