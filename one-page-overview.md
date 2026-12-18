@@ -2,7 +2,7 @@
 
 Below 4% remaining, checkpoint immediately.
 
-Start with the [setup interview](setup-prompt.md) and [standards](standards-prompt.md). Ask one question at a time. Register owner requirements and agent assumptions separately with origins, tests, status and evidence. A new project inherits no permissions.
+Use the [interview](setup-prompt.md) and [standards](standards-prompt.md). One primary agent handles routine work. Group related changes, automate checkpoints and measure accepted deliveries. Keep independent reviews. Never inherit permissions.
 
 ```mermaid
 flowchart LR
